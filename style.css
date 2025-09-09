@@ -1,0 +1,14 @@
+h2{
+  color:purple
+}
+h3{
+  font-style: italic;
+  color: grey;
+}
+a{
+ text-decoration: none;
+}
+body{
+  font-family: sans-serif;
+  text-align: center;
+}
